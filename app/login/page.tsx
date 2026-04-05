@@ -1,19 +1,7 @@
 "use client";
 import { signIn } from "next-auth/react";
-import { useSearchParams, useRouter } from "next/navigation";
-import { useEffect } from "react";
 
 export default function LoginPage() {
-  const searchParams = useSearchParams();
-  const router = useRouter();
-
-  // Clear any OAuth error params from the URL without reloading
-  useEffect(() => {
-    if (searchParams.get("error")) {
-      router.replace("/login");
-    }
-  }, [searchParams, router]);
-
   return (
     <main className="relative z-10 flex items-center justify-center min-h-screen px-6">
       <div
