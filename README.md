@@ -98,6 +98,11 @@ vercel
 
 ---
 
+## Live Demo
+Check out the live application by clicking [here](https://job-tailor-red.vercel.app/)
+
+---
+
 ## Project structure
 
 ```
